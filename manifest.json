@@ -1,0 +1,29 @@
+{
+  "name": "The Big Sixx \u2013 UPSA",
+  "short_name": "Big Sixx",
+  "description": "The Big Six student portal for UPSA Level 100",
+  "start_url": "./splash.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f7f9ff",
+  "theme_color": "#0f2d5e",
+  "scope": "./",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": [
+    "education"
+  ],
+  "lang": "en-GH"
+}
